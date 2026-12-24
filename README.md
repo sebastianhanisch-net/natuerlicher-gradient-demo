@@ -36,6 +36,8 @@ Es gibt **keine Kappung** der Schrittlänge. Eine Grenze für die Länge eines S
 
 Die Lernläufe liegen vorgerechnet in `ngr_tabelle.json` (`python tools/ngr_erzeugen.py`, Prüfen mit `--check`).
 
+**Zum Namen:** „REINFORCE“ steht hier für ein Verfahren in Anlehnung an Williams (1992, Machine Learning 8, 229–256, Abschnitte 4 bis 6), nicht für dessen Verfahren unverändert: Die Demo verrechnet je Schritt die Restkosten der Episode (in der Arbeit: eine Bewertung am Episodenende, den Fall je Schritt deutet sie nur an) und schätzt die Basislinie aus demselben Stapel (dort darf die Basislinie nicht von den Ausgaben der Politik abhängen). Auch die natürlichen und normierten Schrittregeln gehen über ihre Form hinaus (dort hängt die Schrittweite höchstens von den Gewichten und der Zeit ab). Die Sätze der Arbeit nimmt die Demo deshalb nicht in Anspruch.
+
 ## Befunde (gemessen, keine Behauptungen)
 
 ### Ändert die Einheit den Weg? (exakter Gradient, Wagen)
